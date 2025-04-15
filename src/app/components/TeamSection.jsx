@@ -15,10 +15,10 @@ gsap.registerPlugin(ScrollTrigger);
 
 const teamMembers = [
   { name: "Rolland Becker", title: "Investor relations", image: image1 },
-  { name: "Rolland Becker", title: "Investor relations", image: image2 },
-  { name: "Rolland Becker", title: "Investor relations", image: image3 },
-  { name: "Rolland Becker", title: "Investor relations", image: image4 },
-  { name: "Rolland Becker", title: "Investor relations", image: image5 },
+  { name: "Matthias rohig", title: "Corporate Development", image: image2 },
+  { name: "Alexander Tebbe", title: "Founder", image: image3 },
+  { name: "Benjamin Welling", title: "Finance", image: image4 },
+  { name: "rebeka Adam", title: "Business Administration", image: image5 },
 ];
 
 export default function TeamSection() {
