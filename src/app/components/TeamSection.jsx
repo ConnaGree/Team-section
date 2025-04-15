@@ -92,7 +92,14 @@ export default function TeamSection() {
                   alt={member.name}
                   fill
                   className="object-cover"
+                  style={{
+                    WebkitMaskImage:
+                      "linear-gradient(to bottom, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%)",
+                    maskImage:
+                      "linear-gradient(to bottom, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%)",
+                  }}
                 />
+                <div className="absolute top-0 left-0 w-full h-full  pointer-events-none" />
               </div>
               <h2 className="font-bold hidden lg:block text-lg mt-3 team text-white">
                 {member.name}
