@@ -22,16 +22,16 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: "Matter", sans-serif;
+  font-family: "PPMori", sans-serif;
 }
 
-.team {
+/* .team {
   font-family: "KTFJermilovTrial", sans-serif;
 }
 
 .top {
   font-family: "KTFJermilovTrial-Stencil", sans-serif;
-}
+} */
 
 @font-face {
   font-family: "KTFJermilovTrial";
@@ -48,86 +48,43 @@ body {
 }
 
 @font-face {
-  font-family: "Matter";
-  src: url("/fonts/Matter-Regular.ttf") format("truetype");
+  font-family: "PPMori";
+  src: url("/fonts/PPMori-Regular.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
-  font-family: "Matter";
-  src: url("/fonts/Matter-RegularItalic.ttf") format("truetype");
+  font-family: "PPMori";
+  src: url("/fonts/PPMori-RegularItalic.otf") format("opentype");
   font-weight: 400;
   font-style: italic;
 }
 
 @font-face {
-  font-family: "Matter";
-  src: url("/fonts/Matter-Light.ttf") format("truetype");
-  font-weight: 300;
+  font-family: "PPMori";
+  src: url("/fonts/PPMori-Extralight.otf") format("opentype");
+  font-weight: 200;
   font-style: normal;
 }
 
 @font-face {
-  font-family: "Matter";
-  src: url("/fonts/Matter-LightItalic.ttf") format("truetype");
-  font-weight: 300;
+  font-family: "PPMori";
+  src: url("/fonts/PPMori-ExtralightItalic.otf") format("opentype");
+  font-weight: 200;
   font-style: italic;
 }
 
 @font-face {
-  font-family: "Matter";
-  src: url("/fonts/Matter-Medium.ttf") format("truetype");
-  font-weight: 500;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Matter";
-  src: url("/fonts/Matter-MediumItalic.ttf") format("truetype");
-  font-weight: 500;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: "Matter";
-  src: url("/fonts/Matter-SemiBold.ttf") format("truetype");
+  font-family: "PPMori";
+  src: url("/fonts/PPMori-SemiBold.otf") format("opentype");
   font-weight: 600;
   font-style: normal;
 }
 
 @font-face {
-  font-family: "Matter";
-  src: url("/fonts/Matter-SemiBoldItalic.ttf") format("truetype");
+  font-family: "PPMori";
+  src: url("/fonts/PPMori-SemiBoldItalic.otf") format("opentype");
   font-weight: 600;
   font-style: italic;
 }
-
-@font-face {
-  font-family: "Matter";
-  src: url("/fonts/Matter-Bold.ttf") format("truetype");
-  font-weight: 700;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Matter";
-  src: url("/fonts/Matter-BoldItalic.ttf") format("truetype");
-  font-weight: 700;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: "Matter";
-  src: url("/fonts/Matter-Heavy.ttf") format("truetype");
-  font-weight: 800;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Matter";
-  src: url("/fonts/Matter-HeavyItalic.ttf") format("truetype");
-  font-weight: 800;
-  font-style: italic;
-}
-
