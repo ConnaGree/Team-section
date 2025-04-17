@@ -159,7 +159,7 @@ export default function Slogan() {
     <div className="relative overflow-hidden pt-[20rem] bg-gradient-to-r from-[rgb(22,49,92)] to-[rgb(39,86,168)]">
       {/* SVG Path Animation */}
       <div
-        className="absolute top-0  w-full h-full pointer-events-none z-0"
+        className="absolute top-0 pt-[20vh]  w-[105%] ml-[-5%] h-full pointer-events-none z-0"
         ref={svgRef}
       >
         <svg
@@ -331,21 +331,21 @@ export default function Slogan() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10">
-        <div className="header__section ml-[5vw]">
+      <div className="relative z-10 pt-[40vh]">
+        <div className="header__section ml-[3vw]">
           <h1 className="lg:text-[7.5vw] leading-[90%] w-[100%] font-semibold text-white">
             <HeadingLine>We are change </HeadingLine>
             <HeadingLine>makers</HeadingLine>
           </h1>
-          <p className="text-white text-[1.5rem] leading-[130%] 2xl:leading-[100%] 2xl:text-[1.5vw] w-[35%] mt-[2rem]">
+          <p className="text-white text-[1.5rem] leading-[150%] 2xl:leading-[150%] 2xl:text-[1.4vw] w-[30%] mt-[2rem] opacity-80">
             Model, plan, and align your business with a modern, intuitive
             experience designed for everyone on your team.
           </p>
         </div>
 
         {/* Our Team Section */}
-        <div className="team__section pt-[15rem] flex flex-col w-full pl-[10rem]">
-          <h1 className="text-[98px] font-semibold ml-[5vw] text-white">
+        <div className="team__section pt-[65vh] flex flex-col w-full pl-[10rem]">
+          <h1 className="text-[7vw] font-semibold ml-[5vw] text-white">
             <HeadingLine>Our Team</HeadingLine>
           </h1>
           <div className="flex gap-0">
@@ -381,8 +381,8 @@ export default function Slogan() {
         </div>
 
         {/* Board Section */}
-        <div className="team__section pt-[10rem] flex flex-col w-full pl-[15rem]">
-          <h1 className="text-[98px] w-[60%] leading-[95%] font-semibold text-white">
+        <div className="team__section pt-[15rem] flex flex-col w-full pl-[15rem]">
+          <h1 className="text-[7vw] w-[60%] leading-[95%] font-semibold text-white">
             <HeadingLine>Our board </HeadingLine>
             <HeadingLine>of directors</HeadingLine>
           </h1>
@@ -418,23 +418,35 @@ export default function Slogan() {
           </div>
         </div>
 
-        <div className="team__section pt-[10rem] flex flex-col w-full pl-[15rem]">
-          <h1 className="text-[98px] w-[60%] leading-[95%] font-semibold text-white">
+        <div className="team__section pt-[30vh] flex flex-col w-full pl-[15rem] justify-start">
+          <h1 className="text-[7vw] w-[60%] leading-[95%] font-semibold text-white">
             <HeadingLine>Our partners </HeadingLine>
           </h1>
 
-          <div className="flex items-center pb-[5rem] justify-center gap-[70px]  mt-20">
+          <div className="flex items-start pb-[5rem] justify-start gap-[60px] mt-10">
             <div className="text-white gap-4">
-              <FaGoogle className="text-white/70" size={50} />
+              <FaGoogle className="text-white/50" size={100} />
             </div>
             <div className="text-white flex items-center gap-4">
-              <FaFacebookF className="text-white/70" size={50} />
+              <FaFacebookF className="text-white/50" size={100} />
             </div>
             <div className="text-white flex items-center gap-4">
-              <IoLogoGithub className="text-white/70" size={50} />
+              <IoLogoGithub className="text-white/50" size={100} />
             </div>
             <div className="text-white flex items-center gap-4">
-              <FaApple className="text-white/70" size={50} />
+              <FaApple className="text-white/50" size={100} />
+            </div>
+            <div className="text-white gap-4">
+              <FaGoogle className="text-white/50" size={100} />
+            </div>
+            <div className="text-white flex items-center gap-4">
+              <FaFacebookF className="text-white/50" size={100} />
+            </div>
+            <div className="text-white flex items-center gap-4">
+              <IoLogoGithub className="text-white/50" size={100} />
+            </div>
+            <div className="text-white flex items-center gap-4">
+              <FaApple className="text-white/50" size={100} />
             </div>
           </div>
         </div>
