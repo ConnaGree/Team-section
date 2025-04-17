@@ -4,6 +4,9 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 import { useEffect, useRef } from "react";
+import { FaApple, FaGoogle } from "react-icons/fa";
+import { FaFacebookF } from "react-icons/fa6";
+import { IoLogoGithub } from "react-icons/io";
 import scrollSvg from "scroll-svg";
 import { image1, image2, image3, image4, image5 } from "../../../public";
 import { HeadingLine } from "./Top";
@@ -419,6 +422,21 @@ export default function Slogan() {
           <h1 className="text-[98px] w-[60%] leading-[95%] font-semibold text-white">
             <HeadingLine>Our partners </HeadingLine>
           </h1>
+
+          <div className="flex items-center pb-[5rem] justify-center gap-[70px]  mt-20">
+            <div className="text-white gap-4">
+              <FaGoogle className="text-white/70" size={50} />
+            </div>
+            <div className="text-white flex items-center gap-4">
+              <FaFacebookF className="text-white/70" size={50} />
+            </div>
+            <div className="text-white flex items-center gap-4">
+              <IoLogoGithub className="text-white/70" size={50} />
+            </div>
+            <div className="text-white flex items-center gap-4">
+              <FaApple className="text-white/70" size={50} />
+            </div>
+          </div>
         </div>
       </div>
     </div>
