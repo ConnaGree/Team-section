@@ -72,10 +72,10 @@ export default function Slogan() {
       );
       paths.forEach((path) => {
         scrollSvg(path, {
-          draw_origin: "top",
+          draw_origin: "center",
           offset: 0,
           speed: 1,
-          invert: false,
+          invert: true,
           undraw: false,
         });
       });
@@ -99,10 +99,10 @@ export default function Slogan() {
   ];
 
   return (
-    <div className="relative h-auto px-[3rem] overflow-x-hidden pt-[5rem] bg-gradient-to-r from-[rgb(22,49,92)] to-[rgb(39,86,168)]">
+    <div className="relative h-auto px-[3rem] overflow-x-hidden pt-[25rem] bg-gradient-to-r from-[rgb(22,49,92)] to-[rgb(39,86,168)]">
       {/* SVG Path Animation */}
       <div
-        className="absolute top-0 left-[-10%] w-full h-full pointer-events-none z-0"
+        className="absolute top-0  w-full h-full pointer-events-none z-0"
         ref={svgRef}
       >
         <svg
@@ -111,7 +111,7 @@ export default function Slogan() {
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 1440 3325"
-          className=""
+          className="w-full"
         >
           <g clipPath="url(#clip0)">
             <path
@@ -140,12 +140,12 @@ export default function Slogan() {
             />
             <path
               className="runway-is-better-path-2"
-              d="M96.3359 3289.47V1549.47C96.3359 1439.01 185.879 1349.47 296.336 1349.47H728.997C839.454 1349.47 928.997 1259.87 928.997 1149.41C928.998 897.4 928.999 707.809 929 415C929 194.086 1108.09 15 1329 15H1439.99"
+              d="M96.3359 3100.47V1549.47C96.3359 1439.01 185.879 1349.47 296.336 1349.47H728.997C839.454 1349.47 928.997 1259.87 928.997 1149.41C928.998 897.4 928.999 707.809 929 415C929 194.086 1108.09 15 1329 15H1439.99"
               stroke="#F9A600"
               strokeLinecap="round"
               strokeWidth="30"
               style={{
-                strokeDashoffset: -4274.92,
+                strokeDashoffset: -4100.92,
                 strokeDasharray: "0px, 999999px",
                 opacity: 1,
               }}
@@ -174,7 +174,7 @@ export default function Slogan() {
         </div>
 
         {/* Our Team Section */}
-        <div className="team__section pt-[10rem] flex flex-col w-full pl-[10rem]">
+        <div className="team__section pt-[15rem] flex flex-col w-full pl-[10rem]">
           <h1 className="text-[98px] font-semibold text-white">
             <HeadingLine>Our Team</HeadingLine>
           </h1>
